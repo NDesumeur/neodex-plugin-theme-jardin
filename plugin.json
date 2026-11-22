@@ -1,0 +1,36 @@
+{
+  "id": "neodex.themejardin",
+  "name": "Thème Jardin fleuri",
+  "version": "1.0.0",
+  "author": "NDesumeur",
+  "icon": "icon.png",
+  "neobase": ">=4.1.0",
+  "neodex": ">=3.3.9",
+  "type": "theme",
+  "compatibility": [
+    "windows",
+    "linux",
+    "android"
+  ],
+  "mobile": true,
+  "system": false,
+  "dependencies": {},
+  "sdk": "2.1.0",
+  "permissions": [],
+  "description": "Plantes et petites fleurs : une prairie au bas de l’écran, des lianes le long des barres, des fleurs aux coins des panneaux. Un thème de couleurs et de cadres pour NeoDex.",
+  "category": "Thèmes",
+  "themes": [
+    {
+      "id": "jardin",
+      "name": "Jardin fleuri",
+      "style": "jardin",
+      "hue": 110,
+      "sat": 35,
+      "accent": "#7ed957",
+      "light": "#ffb3d1",
+      "third": "#ffe066",
+      "lift": 2.2,
+      "about": "Plantes et petites fleurs : une prairie au bas de l’écran, des lianes le long des barres, des fleurs aux coins des panneaux."
+    }
+  ]
+}
