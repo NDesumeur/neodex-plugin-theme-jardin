@@ -1,0 +1,9 @@
+{
+  "pluginId": "neodex.themejardin",
+  "repo": "NDesumeur/neodex-plugin-theme-jardin",
+  "version": "1.0.0",
+  "sha256": "d7c9023243924524e2328d46eda5e8968aeb05b855e5f3097e32749795a87d10",
+  "approvedAt": "2026-11-22T19:05:25.631Z",
+  "neobase": ">=4.1.0",
+  "signature": "agZvMfDJjpsNcYXSsixCcTv3tlCtHCoMpJEny1QCaatBTAGZLcfSN7v5RsXBaM3/heNTf3sjlKlweTWt93M+BQ=="
+}
