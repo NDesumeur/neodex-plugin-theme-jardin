@@ -1,7 +1,7 @@
 {
   "id": "neodex.themejardin",
   "name": "Thème Jardin fleuri",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#ffb3d1",
       "third": "#ffe066",
       "lift": 2.2,
-      "about": "Plantes et petites fleurs : une prairie au bas de l’écran, des lianes le long des barres, des fleurs aux coins des panneaux."
+      "about": "Plantes et petites fleurs : une prairie au bas de l’écran, des lianes le long des barres, des fleurs aux coins des panneaux.",
+      "css": "jardin.css",
+      "taskbar": "jardin-barre.css"
     }
   ]
 }
